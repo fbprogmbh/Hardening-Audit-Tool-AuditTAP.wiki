@@ -4,4 +4,5 @@
     * [Video tutorial for manual installation](https://github.com/fbprogmbh/Audit-Test-Automation/wiki/How-to-install#video-tutorial-for-manual-installation)
     * [Installer](https://github.com/fbprogmbh/Audit-Test-Automation/wiki/How-to-install#installer)
     * [Linux](https://github.com/fbprogmbh/Audit-Test-Automation/wiki/How-to-install#linux)
+* [Usage](https://github.com/fbprogmbh/Audit-Test-Automation/wiki/Usage)
 * [FAQ](https://github.com/fbprogmbh/Audit-Test-Automation/wiki/FAQ)
