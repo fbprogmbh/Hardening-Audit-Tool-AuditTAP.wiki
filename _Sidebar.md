@@ -1,1 +1,7 @@
-test
+* [Home](https://github.com/fbprogmbh/Audit-Test-Automation/wiki)
+* [How to install](https://github.com/fbprogmbh/Audit-Test-Automation/wiki/How-to-install)
+    * [Installation from PS Gallery](https://github.com/fbprogmbh/Audit-Test-Automation/wiki/How-to-install#installation-from-ps-gallery)
+    * [Video tutorial for manual installation](https://github.com/fbprogmbh/Audit-Test-Automation/wiki/How-to-install#video-tutorial-for-manual-installation)
+    * [Installer](https://github.com/fbprogmbh/Audit-Test-Automation/wiki/How-to-install#installer)
+    * [Linux](https://github.com/fbprogmbh/Audit-Test-Automation/wiki/How-to-install#linux)
+* [FAQ](https://github.com/fbprogmbh/Audit-Test-Automation/wiki/FAQ)
