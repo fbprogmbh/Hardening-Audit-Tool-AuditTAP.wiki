@@ -8,7 +8,7 @@ This section is dedicated to an ever-growing list of frequently asked questions
   - [When downloading my anti virus scanner detects malicious behavior. What does that mean?](#when-downloading-my-anti-virus-scanner-detects-malicious-behavior-what-does-that-mean)
   - [Why is PowerShell console stating commandlet "Save-ATAPHtmlReport" was not found in the module "ATAPAuditor"?](#why-is-powershell-console-stating-commandlet-save-ataphtmlreport-was-not-found-in-the-module-atapauditor-back-to-toc)
   - [How long does it take to create a report from AuditTAP?](#how-long-does-it-take-to-create-a-report-from-audittap)
-  - [How do I change language mode to "FullLanguage"?](#how-do-i-change-language-mode-to-fulllanguage)
+  - [ATAP exits due to PowerShell being configured to "ConstrainedLanguage"](#atap-exits-due-to-powershell-being-configured-to-constrainedlanguage)
 
 
 #### When printing html to PDF, color-scheme-formatting is lost [[Back to TOC]](https://github.com/fbprogmbh/Audit-Test-Automation/blob/master/FAQ/readme.md#table-of-contents)
@@ -52,10 +52,6 @@ Depending on the size of the report you want to create, the time it takes to cre
 * ~ 2 minutes 30 seconds (Microsoft Windows 10)
 Each Audit-Test takes some time and depending on the amount of tests, the final report needs some time to finalise.
 
-#### How do I change language mode to "FullLanguage"?
-```
-$ExecutionContext.SessionState.LanguageMode
-$ExecutionContext.SessionState.LanguageMode = "FullLanguage"
-```
-Remember your old Language mode, so you can change back after running AuditTAP.
-In order for the code above to take effect, ensure to open a new PowerShell session after changing language mode.
+#### ATAP exits due to PowerShell being configured to "ConstrainedLanguage"
+
+When PowerShell is configured to "ConstrainedLanguage" mode, contact your system administrator for help.
