@@ -9,7 +9,7 @@ This section is dedicated to an ever-growing list of frequently asked questions
   - [Why is PowerShell console stating commandlet "Save-ATAPHtmlReport" was not found in the module "ATAPAuditor"?](#why-is-powershell-console-stating-commandlet-save-ataphtmlreport-was-not-found-in-the-module-atapauditor-back-to-toc)
   - [How long does it take to create a report from AuditTAP?](#how-long-does-it-take-to-create-a-report-from-audittap)
   - [ATAP exits due to PowerShell being configured to "ConstrainedLanguage"](#atap-exits-due-to-powershell-being-configured-to-constrainedlanguage)
-  - [Customization](#customization)
+  - [How can I change the default folder for ATAPReports?](#how-can-i-change-the-default-folder-for-atapreports)
 
 
 #### When printing html to PDF, color-scheme-formatting is lost [[Back to TOC]](https://github.com/fbprogmbh/Audit-Test-Automation/blob/master/FAQ/readme.md#table-of-contents)
@@ -57,7 +57,7 @@ Each Audit-Test takes some time and depending on the amount of tests, the final 
 
 When PowerShell is configured to "ConstrainedLanguage" mode, contact your system administrator for help.
 
-#### Customization
+#### How can I change the default folder for ATAPReports?
 
 You can change the default folder for `Save-ATAPHtmlReport`, which is `Documents\ATAPReports`, by creating and later editing the environment variable `ATAPReportPath`. 
 Environment variables can be set for different scopes - please choose the one that fits your needs. The following samples will set the default path to 'C:\ATAPReports'.
