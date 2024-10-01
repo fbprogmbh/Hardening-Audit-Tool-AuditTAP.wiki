@@ -55,3 +55,22 @@ Each Audit-Test takes some time and depending on the amount of tests, the final 
 #### ATAP exits due to PowerShell being configured to "ConstrainedLanguage"
 
 When PowerShell is configured to "ConstrainedLanguage" mode, contact your system administrator for help.
+
+#### Customization
+
+You can change the default folder for `Save-ATAPHtmlReport`, which is `Documents\ATAPReports`, by creating and later editing the environment variable `ATAPReportPath`. 
+Environment variables can be set for different scopes - please choose the one that fits your needs. The following samples will set the default path to 'C:\ATAPReports'.
+
+Temporary scope: CurrentSession
+```PowerShell
+$env:ATAPReportPath = 'C:\ATAPReports'
+```
+
+Permanent scope: CurrentUser
+```PowerShell
+[System.Environment]::SetEnvironmentVariable('ATAPReportPath','C:\ATAPReports',[System.EnvironmentVariableTarget]::User)
+```
+Permanent scope: Machine
+```PowerShell
+[System.Environment]::SetEnvironmentVariable('ATAPReportPath','C:\ATAPReports',[System.EnvironmentVariableTarget]::Machine)
+```
