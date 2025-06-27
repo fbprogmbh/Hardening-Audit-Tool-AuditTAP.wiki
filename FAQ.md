@@ -11,7 +11,7 @@ This section is dedicated to an ever-growing list of frequently asked questions
   - [ATAP exits due to PowerShell being configured to "ConstrainedLanguage"](#atap-exits-due-to-powershell-being-configured-to-constrainedlanguage)
   - [How to change the default folder for ATAPReports](#how-to-change-the-default-folder-for-atapreports)
   - [How to convert reports to xml instead of HTML](#how-to-convert-reports-to-xml-instead-of-html)
-
+  - [Why is setting x rated as false, even though it is on default, which matches the expected value?](#why-is-setting-x-rated-as-false-even-though-it-is-on-default-which-matches-the-expected-value-back-to-toc)
 
 #### When printing html to PDF, color-scheme-formatting is lost [[Back to TOC]](https://github.com/fbprogmbh/Audit-Test-Automation/blob/master/FAQ/readme.md#table-of-contents)
 
@@ -87,3 +87,6 @@ $Reportname = "Microsoft Windows 11"
 $FilePath = "C://YourPath/YourFileName.xml"
 ConvertTo-Xml -InputObject (Invoke-ATAPReport -ReportName $ReportName) -As "String" -Depth 10 | Out-File -FilePath $FilePath
 ```
+#### Why is setting x rated as false, even though it is on default, which matches the expected value? [[Back to TOC]](https://github.com/fbprogmbh/Audit-Test-Automation/blob/master/FAQ/readme.md#table-of-contents)
+
+While a setting that is not explicitly being configured and thus the defaults apply will match certain hardening requirements, MS may at any time change default behaviors, which has happened in the past, sometimes documented, sometimes undocumented. We follow CIS' opinion here and rate this as not passed to account for such situations and encourage secure configuration.
