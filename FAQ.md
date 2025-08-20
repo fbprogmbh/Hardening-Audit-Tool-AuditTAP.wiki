@@ -5,12 +5,12 @@ This section is dedicated to an ever-growing list of frequently asked questions
 
   - [When printing html to PDF, color-scheme-formatting is lost](#when-printing-html-to-pdf-color-scheme-formatting-is-lost-back-to-toc)
   - [Can we add specific exclusions to be more compliant?](#can-we-add-specific-exclusions-to-be-more-compliant-back-to-toc)
-  - [When downloading my anti virus scanner detects malicious behavior. What does that mean?](#when-downloading-my-anti-virus-scanner-detects-malicious-behavior-what-does-that-mean)
+  - [When downloading my anti virus scanner detects malicious behavior. What does that mean?](#when-downloading-my-anti-virus-scanner-detects-malicious-behavior-what-does-that-mean-back-to-toc)
   - [Why is PowerShell console stating commandlet "Save-ATAPHtmlReport" was not found in the module "ATAPAuditor"?](#why-is-powershell-console-stating-commandlet-save-ataphtmlreport-was-not-found-in-the-module-atapauditor-back-to-toc)
-  - [How long does it take to create a report from AuditTAP?](#how-long-does-it-take-to-create-a-report-from-audittap)
-  - [ATAP exits due to PowerShell being configured to "ConstrainedLanguage"](#atap-exits-due-to-powershell-being-configured-to-constrainedlanguage)
-  - [How to change the default folder for ATAPReports](#how-to-change-the-default-folder-for-atapreports)
-  - [How to convert reports to xml instead of HTML](#how-to-convert-reports-to-xml-instead-of-html)
+  - [How long does it take to create a report from AuditTAP?](#how-long-does-it-take-to-create-a-report-from-audittap-back-to-toc)
+  - [ATAP exits due to PowerShell being configured to "ConstrainedLanguage"](#atap-exits-due-to-powershell-being-configured-to-constrainedlanguage-back-to-toc)
+  - [How to change the default folder for ATAPReports](#how-to-change-the-default-folder-for-atapreports-back-to-toc)
+  - [How to convert reports to xml instead of HTML](#how-to-convert-reports-to-xml-instead-of-html-back-to-toc)
   - [Why is setting x rated as false, even though it is on default, which matches the expected value?](#why-is-setting-x-rated-as-false-even-though-it-is-on-default-which-matches-the-expected-value-back-to-toc)
 
 #### When printing html to PDF, color-scheme-formatting is lost [[Back to TOC]](https://github.com/fbprogmbh/Hardening-Audit-Tool-AuditTAP-Audit-Test-Automation-Package/wiki/FAQ#table-of-contents)
