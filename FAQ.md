@@ -12,7 +12,7 @@ This section is dedicated to an ever-growing list of frequently asked questions
   - [How to change the default folder for ATAPReports](#how-to-change-the-default-folder-for-atapreports-back-to-toc)
   - [How to convert reports to xml instead of HTML](#how-to-convert-reports-to-xml-instead-of-html-back-to-toc)
   - [Why is setting x rated as false, even though it is on default, which matches the expected value?](#why-is-setting-x-rated-as-false-even-though-it-is-on-default-which-matches-the-expected-value-back-to-toc)
-  - [Can I run multiple reports at the same time?](#Can-I-run-multiple-reports-at-the-same-time-back-to-toc)
+  - [Can I run multiple reports at the same time?](#can-I-run-multiple-reports-at-the-same-time-back-to-toc)
 
 #### When printing html to PDF, color-scheme-formatting is lost [[Back to TOC ⤴]](https://github.com/fbprogmbh/Hardening-Audit-Tool-AuditTAP-Audit-Test-Automation-Package/wiki/FAQ#table-of-contents)
 
