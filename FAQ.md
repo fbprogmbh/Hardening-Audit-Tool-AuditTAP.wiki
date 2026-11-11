@@ -12,6 +12,7 @@ This section is dedicated to an ever-growing list of frequently asked questions
   - [How to change the default folder for ATAPReports](#how-to-change-the-default-folder-for-atapreports-back-to-toc)
   - [How to convert reports to xml instead of HTML](#how-to-convert-reports-to-xml-instead-of-html-back-to-toc)
   - [Why is setting x rated as false, even though it is on default, which matches the expected value?](#why-is-setting-x-rated-as-false-even-though-it-is-on-default-which-matches-the-expected-value-back-to-toc)
+  - [Can I run multiple reports at the same time?](#Can-I-run-multiple-reports-at-the-same-time-back-to-toc)
 
 #### When printing html to PDF, color-scheme-formatting is lost [[Back to TOC ⤴]](https://github.com/fbprogmbh/Hardening-Audit-Tool-AuditTAP-Audit-Test-Automation-Package/wiki/FAQ#table-of-contents)
 
@@ -90,3 +91,12 @@ ConvertTo-Xml -InputObject (Invoke-ATAPReport -ReportName $ReportName) -As "Stri
 #### Why is setting x rated as false, even though it is on default, which matches the expected value? [[Back to TOC ⤴]](https://github.com/fbprogmbh/Hardening-Audit-Tool-AuditTAP-Audit-Test-Automation-Package/wiki/FAQ#table-of-contents)
 
 While a setting that is not explicitly being configured and thus the defaults apply will match certain hardening requirements, MS may at any time change default behaviors, which has happened in the past, sometimes documented, sometimes undocumented. We follow CIS' opinion here and rate this as not passed to account for such situations and encourage secure configuration.
+
+#### Can I run multiple reports at the same time? [[Back to TOC ⤴]](https://github.com/fbprogmbh/Hardening-Audit-Tool-AuditTAP-Audit-Test-Automation-Package/wiki/FAQ#table-of-contents)
+
+No, it's not possible to run two tests simultaneously, but you can chain reports together, so they get executed one after another. To do this, use the following format:
+
+```ps
+Save-ATAPHtmlReport -ReportName "Microsoft Windows 11" ; Save-ATAPHtmlReport -ReportName "Microsoft Edge"
+```
+This will create a Report for the Operting system Windows 11, followed by a second report, targeting Microsoft Edge.
